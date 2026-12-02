@@ -50,6 +50,7 @@ A curated list of repositories and papers on Embodied AI in ROS ecosystem.
 ### Related `awesome-*` lists
 
 - [awesome-foundation-model-ros](https://github.com/ycheng517/awesome-foundation-model-ros) - a collection of ROS projects and resources utilizing or simplifying the application of foundation models in robotics.
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) - a bilingual robotics resource guide with ROS 2 software, robot-learning models, datasets and benchmarks.
 
 ## Other EmbodiedAI Repositories
 
