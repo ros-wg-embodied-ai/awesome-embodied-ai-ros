@@ -7,6 +7,7 @@ A curated list of repositories and papers on Embodied AI in ROS ecosystem.
 
 ## Repositories
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 ### Frameworks
 
 - [rai](https://github.com/RobotecAI/rai) - a generic AI Agent framework for ROS 2.
