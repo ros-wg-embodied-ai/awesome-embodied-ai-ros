@@ -18,6 +18,7 @@ A curated list of repositories and papers on Embodied AI in ROS ecosystem.
 
 - [ros_to_markdown](https://github.com/RobRoyce/ros_to_markdown) - convert ROS systems to Markdown for LLM processing.
 - [git2md](https://github.com/xpos587/git2md) - tool for converting Git repository contents into Markdown format.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - deterministic Rust C-ABI, Python, and ROS 2 safety constraint verifier and benchmark for embodied AI control loops.
 
 ### User tools
 
